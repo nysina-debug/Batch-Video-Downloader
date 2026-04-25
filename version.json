@@ -1,0 +1,11 @@
+{
+  "version": "1.11.0",
+  "release_date": "2026-04-24",
+  "download_url": "https://updated.hangkhmer.com/BatchVideoConverter.exe",
+  "sha256": "3164a33337e6f471535721690fa8c5ce3d1e953a24dbd6658f905a5006f5fb01",
+  "changelog": [
+    "Primary updater source moved to updated.hangkhmer.com",
+    "Added SHA-256 verification for downloaded updates",
+    "Improved preview and update reliability"
+  ]
+}
